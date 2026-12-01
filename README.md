@@ -180,7 +180,7 @@ This structure represents the intended organization and does not imply that all 
 
 Development tasks, implementation priorities, and project progress are organized through Trello.
 
-**Project Board:** [Academia Conectada — Development Board](https://trello.com/b/KdNio3Z4/academia-conectada-cond-ana-laura)
+**Project Board:** [Academia Conectada — Development Board](https://trello.com/b/KdNio3Z4/academia-conectada)
 
 ## Project Status
 
